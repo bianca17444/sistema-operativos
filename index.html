@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas Operativos</title>
+    <meta name="description" content="Descubre el fascinante mundo de los sistemas operativos, firmware, gestión de procesos, memoria y kernel. Guía completa en español con contenido interactivo.">
+    <meta name="keywords" content="sistemas operativos, firmware, kernel, memoria RAM, procesos, hilos, CPU, gestión de memoria, Linux, Windows, macOS">
+    <link rel="stylesheet" href="/styles/styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-background"></div>
+        <div class="particles" id="particles"></div>
+        
+        <div class="container hero-content">
+            <h1 class="hero-title animate-fade-in">Sistemas Operativos</h1>
+            <p class="hero-subtitle">Descubre el fascinante mundo de los sistemas operativos, firmware y la gestión de recursos computacionales</p>
+            <a href="#firmware" class="btn-primary">
+                Explorar Contenido
+                <span class="arrow-down">↓</span>
+            </a>
+            
+            <div class="hero-cards">
+                <div class="hero-card floating">
+                    <div class="card-icon">🔧</div>
+                    <h3>Firmware</h3>
+                </div>
+                <div class="hero-card floating" style="animation-delay: 0.3s;">
+                    <div class="card-icon">⚙️</div>
+                    <h3>Gestión de Procesos</h3>
+                </div>
+                <div class="hero-card floating" style="animation-delay: 0.6s;">
+                    <div class="card-icon">💾</div>
+                    <h3>Memoria</h3>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">↓</div>
+    </section>
+
+    <!-- Firmware Section -->
+    <section id="firmware" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">¿Qué es el Firmware? 🔧</h2>
+                <p class="section-subtitle">El programa especial que hace funcionar tus dispositivos desde que se encienden</p>
+            </div>
+
+            <div class="cards-container">
+                <div class="interactive-card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <div class="card-icon-large">🔧</div>
+                        <div class="card-title-wrapper">
+                            <h3>Concepto de Firmware</h3>
+                            <p>El puente entre hardware y software</p>
+                        </div>
+                        <span class="chevron">▼</span>
+                    </div>
+                    <div class="card-content">
+                        <ul class="feature-list">
+                            <li>Es un programa especial dentro del hardware (la parte física de un aparato electrónico)</li>
+                            <li>Se encarga de hacer funcionar el dispositivo desde que se enciende</li>
+                            <li>Está guardado en memoria que no se borra al apagar (ROM o memoria flash)</li>
+                            <li>Es como el manual de instrucciones interno del aparato</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="interactive-card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <div class="card-icon-large">📋</div>
+                        <div class="card-title-wrapper">
+                            <h3>Funciones del Firmware</h3>
+                            <p>¿Para qué sirve?</p>
+                        </div>
+                        <span class="chevron">▼</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="grid-2">
+                            <div class="info-box">
+                                <h4>Control Básico</h4>
+                                <p>Da las órdenes básicas para que el aparato funcione y controla botones, pantallas, motores, luces, sonido y sensores</p>
+                            </div>
+                            <div class="info-box">
+                                <h4>Comunicación</h4>
+                                <p>Hace posible que el hardware se comunique con el software y actúa como puente entre ambos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="interactive-card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <div class="card-icon-large">📱</div>
+                        <div class="card-title-wrapper">
+                            <h3>Ejemplos de Uso</h3>
+                            <p>Firmware en dispositivos cotidianos</p>
+                        </div>
+                        <span class="chevron">▼</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="grid-3">
+                            <div class="example-card">
+                                <div class="example-icon">📱</div>
+                                <div class="example-title">Celular</div>
+                                <p>Controla carga, encendido, pantalla táctil</p>
+                            </div>
+                            <div class="example-card">
+                                <div class="example-icon">🖨️</div>
+                                <div class="example-title">Impresora</div>
+                                <p>Coordina motores, tinta y sensores</p>
+                            </div>
+                            <div class="example-card">
+                                <div class="example-icon">📺</div>
+                                <div class="example-title">Televisor</div>
+                                <p>Gestiona señal de vídeo, volumen, menú</p>
+                            </div>
+                            <div class="example-card">
+                                <div class="example-icon">📡</div>
+                                <div class="example-title">Router</div>
+                                <p>Administra red Wi-Fi, claves, conexiones</p>
+                            </div>
+                            <div class="example-card">
+                                <div class="example-icon">❄️</div>
+                                <div class="example-title">Refrigerador</div>
+                                <p>Controla temperatura, puerta, modo ahorro</p>
+                            </div>
+                            <div class="example-card">
+                                <div class="example-icon">⌚</div>
+                                <div class="example-title">Smartwatch</div>
+                                <p>Gestiona sensores de salud y conectividad</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BIOS/UEFI Section -->
+    <section id="bios" class="section alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">BIOS y UEFI 🖥️</h2>
+                <p class="section-subtitle">Los firmware fundamentales que inician tu computadora</p>
+            </div>
+
+            <div class="cards-container">
+                <div class="interactive-card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <div class="card-icon-large">💻</div>
+                        <div class="card-title-wrapper">
+                            <h3>¿Qué es el BIOS?</h3>
+                            <p>Basic Input/Output System</p>
+                        </div>
+                        <span class="chevron">▼</span>
+                    </div>
+                    <div class="card-content">
+                        <p>El BIOS es el firmware tradicional que inicializa y prueba el hardware del sistema durante el proceso de arranque.</p>
+                        <div class="grid-2">
+                            <div class="info-box">
+                                <h4>Funciones principales</h4>
+                                <ul class="simple-list">
+                                    <li>POST (Power-On Self Test)</li>
+                                    <li>Detección de hardware</li>
+                                    <li>Carga del sistema operativo</li>
+                                    <li>Configuración básica del sistema</li>
+                                </ul>
+                            </div>
+                            <div class="info-box">
+                                <h4>Características</h4>
+                                <ul class="simple-list">
+                                    <li>Interfaz de texto simple</li>
+                                    <li>Modo de 16 bits</li>
+                                    <li>Compatible con MBR</li>
+                                    <li>Tecnología más antigua</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="comparison-table">
+                    <h3>BIOS vs UEFI - Comparación</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Característica</th>
+                                <th>BIOS</th>
+                                <th>UEFI</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Interfaz</td>
+                                <td>Texto</td>
+                                <td>Gráfica con mouse</td>
+                            </tr>
+                            <tr>
+                                <td>Velocidad de arranque</td>
+                                <td>Más lento</td>
+                                <td>Más rápido</td>
+                            </tr>
+                            <tr>
+                                <td>Tamaño máximo de disco</td>
+                                <td>2 TB</td>
+                                <td>9.4 ZB</td>
+                            </tr>
+                            <tr>
+                                <td>Particiones</td>
+                                <td>MBR</td>
+                                <td>GPT</td>
+                            </tr>
+                            <tr>
+                                <td>Secure Boot</td>
+                                <td>❌ No</td>
+                                <td>✅ Sí</td>
+                            </tr>
+                            <tr>
+                                <td>Modo</td>
+                                <td>16 bits</td>
+                                <td>32/64 bits</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- File Systems Section -->
+    <section id="filesystems" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sistemas de Archivos 💾</h2>
+                <p class="section-subtitle">Cómo se organiza y almacena la información en tus dispositivos</p>
+            </div>
+
+            <div class="tabs-container">
+                <div class="tabs-list">
+                    <button class="tab-button active" onclick="switchTab(event, 'fat-exfat')">FAT32 / exFAT</button>
+                    <button class="tab-button" onclick="switchTab(event, 'ntfs')">NTFS</button>
+                    <button class="tab-button" onclick="switchTab(event, 'ext4')">EXT4</button>
+                    <button class="tab-button" onclick="switchTab(event, 'apfs')">APFS</button>
+                </div>
+
+                <div id="fat-exfat" class="tab-content active">
+                    <div class="grid-2">
+                        <div class="fs-card">
+                            <h3>FAT32</h3>
+                            <p>Uno de los primeros sistemas ampliamente compatibles</p>
+                            <div class="pros-cons">
+                                <div>
+                                    <strong>✅ Ventajas:</strong>
+                                    <ul>
+                                        <li>Compatible con casi todos los dispositivos</li>
+                                        <li>Ideal para memorias USB y tarjetas SD</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <strong>❌ Limitaciones:</strong>
+                                    <ul>
+                                        <li>No admite archivos mayores a 4 GB</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="fs-card">
+                            <h3>exFAT</h3>
+                            <p>Evolución de FAT32 creado por Microsoft</p>
+                            <div class="pros-cons">
+                                <div>
+                                    <strong>✅ Ventajas:</strong>
+                                    <ul>
+                                        <li>Soporta archivos de más de 4 GB</li>
+                                        <li>Compatible con Windows y macOS</li>
+                                        <li>Perfecto para pendrives y discos externos</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="ntfs" class="tab-content">
+                    <div class="fs-detail">
+                        <h3>NTFS - Sistema Nativo de Windows</h3>
+                        <div class="grid-2">
+                            <div class="info-box">
+                                <h4>✅ Ventajas</h4>
+                                <ul>
+                                    <li>Maneja archivos grandes sin límite</li>
+                                    <li>Permisos de usuario avanzados</li>
+                                    <li>Cifrado y compresión de archivos</li>
+                                    <li>Recuperación de errores integrada</li>
+                                </ul>
+                            </div>
+                            <div class="info-box">
+                                <h4>❌ Limitaciones</h4>
+                                <ul>
+                                    <li>macOS no puede escribir sin software adicional</li>
+                                    <li>Menos compatible con dispositivos antiguos</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="highlight-box">
+                            <strong>Recomendado para:</strong> Discos duros internos en Windows o cuando se requieren funciones avanzadas de seguridad
+                        </div>
+                    </div>
+                </div>
+
+                <div id="ext4" class="tab-content">
+                    <div class="fs-detail">
+                        <h3>EXT4 - Sistema de Linux</h3>
+                        <p>El sistema más utilizado en entornos Linux. Rápido, confiable y con soporte para archivos grandes.</p>
+                        <div class="features-grid">
+                            <div class="feature-item">
+                                <span class="feature-icon">🛡️</span>
+                                <span>Journaling para protección de datos</span>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-icon">⚡</span>
+                                <span>Rendimiento optimizado</span>
+                            </div>
+                            <div class="feature-item">
+                                <span class="feature-icon">🖥️</span>
+                                <span>Ideal para Raspberry Pi y servidores</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="apfs" class="tab-content">
+                    <div class="fs-detail">
+                        <h3>APFS - Apple File System</h3>
+                        <p>Sistema moderno de Apple diseñado específicamente para discos SSD</p>
+                        <div class="grid-2">
+                            <div class="feature-box">
+                                <div class="feature-title">🔒 Cifrado Nativo</div>
+                                <p>Seguridad integrada en el sistema</p>
+                            </div>
+                            <div class="feature-box">
+                                <div class="feature-title">📸 Snapshots</div>
+                                <p>Copias instantáneas de seguridad</p>
+                            </div>
+                            <div class="feature-box">
+                                <div class="feature-title">⚡ Optimizado</div>
+                                <p>Diseñado para discos SSD</p>
+                            </div>
+                            <div class="feature-box">
+                                <div class="feature-title">🍎 Exclusivo</div>
+                                <p>Solo macOS e iOS</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partitions MBR vs GPT -->
+    <section id="particiones" class="section alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Particiones: MBR vs GPT 💿</h2>
+            </div>
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Característica</th>
+                            <th>MBR</th>
+                            <th>GPT</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Límite de particiones</td>
+                            <td>Máximo 4 primarias</td>
+                            <td>Hasta 128 particiones</td>
+                        </tr>
+                        <tr>
+                            <td>Tamaño máximo</td>
+                            <td>Hasta 2 TB</td>
+                            <td>Hasta 9.4 ZB</td>
+                        </tr>
+                        <tr>
+                            <td>Compatibilidad</td>
+                            <td>BIOS y sistemas antiguos</td>
+                            <td>Necesita UEFI</td>
+                        </tr>
+                        <tr>
+                            <td>Verificación de errores</td>
+                            <td>❌ No</td>
+                            <td>✅ Sí (CRC32)</td>
+                        </tr>
+                        <tr>
+                            <td>Identificadores únicos</td>
+                            <td>❌ No</td>
+                            <td>✅ Sí (GUID)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Types of OS -->
+    <section id="tipos-so" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Tipos de Sistemas Operativos 📱💻🖥️</h2>
+                <p class="section-subtitle">Diferentes sistemas operativos según el dispositivo y uso</p>
+            </div>
+
+            <div class="os-types-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Dispositivo</th>
+                            <th>Tipo de S.O.</th>
+                            <th>Nombre del S.O.</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>📱 Teléfono celular</td>
+                            <td>Móvil</td>
+                            <td class="highlight">Android / iOS</td>
+                        </tr>
+                        <tr>
+                            <td>💻 Computadora personal</td>
+                            <td>Multitarea, Monousuario</td>
+                            <td class="highlight">Windows 10 / macOS / Linux</td>
+                        </tr>
+                        <tr>
+                            <td>🎮 Consola de videojuegos</td>
+                            <td>Móvil o en tiempo real</td>
+                            <td class="highlight">Orbis OS (PS4) / Xbox OS</td>
+                        </tr>
+                        <tr>
+                            <td>🏭 Máquina industrial</td>
+                            <td>En tiempo real</td>
+                            <td class="highlight">QNX / VxWorks / RTLinux</td>
+                        </tr>
+                        <tr>
+                            <td>🖥️ Servidor de empresa</td>
+                            <td>Multiusuario, Multitarea</td>
+                            <td class="highlight">Linux Server / Windows Server</td>
+                        </tr>
+                        <tr>
+                            <td>👥 Computadora multiusuario</td>
+                            <td>Multiusuario</td>
+                            <td class="highlight">UNIX / Linux</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Interface -->
+    <section id="interfaz" class="section alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Interfaz de Usuario 🖱️</h2>
+                <p class="section-subtitle">Cómo interactuamos con el sistema operativo</p>
+            </div>
+
+            <div class="grid-2">
+                <div class="interface-card">
+                    <div class="interface-icon">🖥️</div>
+                    <h3>GUI - Interfaz Gráfica</h3>
+                    <p>Graphical User Interface</p>
+                    <div class="interface-features">
+                        <div>
+                            <strong>✅ Ventajas</strong>
+                            <ul>
+                                <li>Fácil de usar e intuitiva</li>
+                                <li>No requiere conocimientos técnicos</li>
+                                <li>Visual y atractiva</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong>📊 Ejemplos</strong>
+                            <ul>
+                                <li>Windows 10/11</li>
+                                <li>macOS</li>
+                                <li>Ubuntu (Linux con GUI)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="interface-card">
+                    <div class="interface-icon">⌨️</div>
+                    <h3>CLI - Línea de Comandos</h3>
+                    <p>Command Line Interface</p>
+                    <div class="interface-features">
+                        <div>
+                            <strong>✅ Ventajas</strong>
+                            <ul>
+                                <li>Muy rápida y eficiente</li>
+                                <li>Control total del sistema</li>
+                                <li>Automatización con scripts</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong>💻 Ejemplos</strong>
+                            <ul>
+                                <li>Terminal de Linux</li>
+                                <li>CMD de Windows</li>
+                                <li>PowerShell</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="terminal-example">
+                        <code>$ ls -la<br>$ cd /home/usuario<br>$ sudo apt update</code>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OS Services -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Servicios del Sistema Operativo ⚙️</h2>
+                <p class="section-subtitle">Las funciones esenciales que hacen posible el funcionamiento de tu computadora</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Gestión de Procesos</h3>
+                    <p>Crea, ejecuta y administra programas en multitarea</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💾</div>
+                    <h3>Gestión de Memoria</h3>
+                    <p>Asigna y controla el uso de RAM entre aplicaciones</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📁</div>
+                    <h3>Sistema de Archivos</h3>
+                    <p>Organiza archivos en carpetas con permisos de acceso</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🖥️</div>
+                    <h3>Gestión de Dispositivos</h3>
+                    <p>Controla teclado, mouse, impresora y otros periféricos</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Seguridad</h3>
+                    <p>Protege datos con autenticación y cifrado</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <h3>Gestión de Red</h3>
+                    <p>Administra conexiones WiFi, LAN y protocolos TCP/IP</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Management -->
+    <section id="processes" class="section alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Gestión de Procesos 🔄</h2>
+                <p class="section-subtitle">Cómo el sistema operativo ejecuta y controla múltiples programas simultáneamente</p>
+            </div>
+
+            <div class="cards-container">
+                <div class="interactive-card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <div class="card-icon-large">🔄</div>
+                        <div class="card-title-wrapper">
+                            <h3>Estados de un Proceso</h3>
+                            <p>El ciclo de vida de un programa</p>
+                        </div>
+                        <span class="chevron">▼</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="process-states">
+                            <div class="state-item">
+                                <strong>🆕 Nuevo</strong>
+                                <p>El proceso se crea y el SO prepara sus recursos</p>
+                            </div>
+                            <div class="state-item">
+                                <strong>⏳ Listo</strong>
+                                <p>En memoria, esperando turno para usar la CPU</p>
+                            </div>
+                            <div class="state-item">
+                                <strong>▶️ Ejecutando</strong>
+                                <p>Está siendo procesado actualmente en la CPU</p>
+                            </div>
+                            <div class="state-item">
+                                <strong>⏸️ Bloqueado</strong>
+                                <p>Espera evento externo (disco, teclado, red)</p>
+                            </div>
+                            <div class="state-item">
+                                <strong>✅ Terminado</strong>
+                                <p>Completó su ejecución, se liberan recursos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="interactive-card">
+                    <div class="card-header" onclick="toggleCard(this)">
+                        <div class="card-icon-large">📊</div>
+                        <div class="card-title-wrapper">
+                            <h3>Algoritmos de Planificación</h3>
+                            <p>Cómo decide el SO qué proceso ejecutar</p>
+                        </div>
+                        <span class="chevron">▼</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="algorithms-list">
+                            <div class="algorithm-item">
+                                <strong>FIFO:</strong> Primero en llegar, primero en ser atendido
+                            </div>
+                            <div class="algorithm-item">
+                                <strong>SJF:</strong> Ejecuta primero el proceso más corto
+                            </div>
+                            <div class="algorithm-item">
+                                <strong>Round Robin:</strong> Asigna tiempo igual a cada proceso (equitativo)
+                            </div>
+                            <div class="algorithm-item">
+                                <strong>Prioridades:</strong> Ejecuta procesos según su prioridad asignada
+                            </div>
+                            <div class="algorithm-item">
+                                <strong>Multinivel:</strong> Combina varios algoritmos según tipo de proceso
+                            </div>
+                        </div>
+                        <div class="highlight-box">
+                            <strong>⚡ Más eficiente:</strong> Round Robin y Multinivel con retroalimentación para sistemas interactivos
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IPC -->
+    <section id="ipc" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">IPC - Comunicación Entre Procesos 🔗</h2>
+                <p class="section-subtitle">Cómo los procesos "hablan" entre sí para cooperar</p>
+            </div>
+
+            <div class="ipc-methods">
+                <div class="ipc-card">
+                    <div class="ipc-icon">🔧</div>
+                    <h3>Pipes (Tuberías)</h3>
+                    <p class="ipc-desc">Transmiten datos en flujo de un proceso a otro</p>
+                    <div class="ipc-examples">
+                        <div class="example-box">
+                            <strong>Ejemplo cotidiano:</strong>
+                            <p>Una cinta transportadora que pasa platos de un cocinero a otro</p>
+                        </div>
+                        <div class="example-box">
+                            <strong>Ejemplo en PC:</strong>
+                            <p>dir | more → un comando envía su salida al siguiente</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ipc-card">
+                    <div class="ipc-icon">💾</div>
+                    <h3>Memoria Compartida</h3>
+                    <p class="ipc-desc">Varios procesos usan la misma zona de memoria</p>
+                    <div class="ipc-examples">
+                        <div class="example-box">
+                            <strong>Ejemplo cotidiano:</strong>
+                            <p>Una pizarra en la que todos escriben y leen mensajes</p>
+                        </div>
+                        <div class="example-box">
+                            <strong>Ejemplo en PC:</strong>
+                            <p>Procesos que trabajan sobre un mismo bloque de RAM</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ipc-card">
+                    <div class="ipc-icon">🚦</div>
+                    <h3>Semáforos</h3>
+                    <p class="ipc-desc">Controlan el acceso a recursos para evitar conflictos</p>
+                    <div class="ipc-examples">
+                        <div class="example-box">
+                            <strong>Ejemplo cotidiano:</strong>
+                            <p>Un semáforo de tránsito, cada auto pasa en su turno</p>
+                        </div>
+                        <div class="example-box">
+                            <strong>Ejemplo en PC:</strong>
+                            <p>Varios procesos que quieren usar una impresora</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ipc-card">
+                    <div class="ipc-icon">🌐</div>
+                    <h3>Sockets</h3>
+                    <p class="ipc-desc">Comunicación entre procesos en diferentes computadoras</p>
+                    <div class="ipc-examples">
+                        <div class="example-box">
+                            <strong>Ejemplo cotidiano:</strong>
+                            <p>Una llamada telefónica entre personas en ciudades distintas</p>
+                        </div>
+                        <div class="example-box">
+                            <strong>Ejemplo en PC:</strong>
+                            <p>Un navegador web comunicándose con un servidor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memory Management -->
+    <section id="memory" class="section alt-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Gestión de Memoria 💾</h2>
+                <p class="section-subtitle">Cómo el sistema administra y optimiza el uso de la memoria</p>
+            </div>
+
+            <div class="memory-types">
+                <div class="memory-card">
+                    <div class="memory-icon">⚡</div>
+                    <h3>Memoria Caché</h3>
+                    <p class="memory-speed">Ultrarrápida, dentro del CPU</p>
+                    <p>Guarda datos frecuentes para acceso instantáneo</p>
+                </div>
+                <div class="memory-card">
+                    <div class="memory-icon">🎯</div>
+                    <h3>Memoria RAM</h3>
+                    <p class="memory-speed">Principal, volátil</p>
+                    <p>Almacena programas y datos en uso actualmente</p>
+                </div>
+                <div class="memory-card">
+                    <div class="memory-icon">💿</div>
+                    <h3>Memoria Virtual</h3>
+                    <p class="memory-speed">Disco duro como RAM extra</p>
+                    <p>Amplía la memoria cuando la RAM se llena</p>
+                </div>
+            </div>
+
+            <div class="memory-workflow">
+                <h3>Funcionamiento del Sistema</h3>
+                <div class="workflow-steps">
+                    <div class="step">1️⃣ El procesador solicita datos</div>
+                    <div class="step">2️⃣ Se revisa primero en la Caché (más rápido)</div>
+                    <div class="step">3️⃣ Si no está, se busca en la RAM</div>
+                    <div class="step">4️⃣ Si la RAM está llena, se usa Memoria Virtual</div>
+                    <div class="step">5️⃣ El SO organiza qué datos van en cada nivel</div>
+                </div>
+                <div class="warning-box">
+                    ⚠️ <strong>Importante:</strong> La memoria virtual es más lenta porque usa el disco duro. Por eso es mejor tener suficiente RAM.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kernel -->
+    <section id="kernel" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">El Kernel 🎯</h2>
+                <p class="section-subtitle">El núcleo del sistema operativo que controla todo</p>
+            </div>
+
+            <div class="kernel-info">
+                <div class="kernel-description">
+                    <p>El kernel es el núcleo del sistema operativo, encargado de comunicar el hardware con el software y administrar todos los recursos del sistema.</p>
+                </div>
+
+                <div class="kernel-functions">
+                    <div class="function-item">⚙️ Controla procesos</div>
+                    <div class="function-item">💾 Administra memoria RAM</div>
+                    <div class="function-item">🖥️ Gestiona dispositivos</div>
+                    <div class="function-item">📁 Maneja archivos</div>
+                    <div class="function-item">🔗 Intermediario HW/SW</div>
+                </div>
+            </div>
+
+            <div class="kernel-types-table">
+                <h3>Tipos de Kernel</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tipo</th>
+                            <th>Características</th>
+                            <th>Ejemplos</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Monolítico</td>
+                            <td>Todo dentro del núcleo - Rápido pero menos seguro</td>
+                            <td>Linux, Unix</td>
+                        </tr>
+                        <tr>
+                            <td>Microkernel</td>
+                            <td>Solo funciones básicas - Más seguro pero más lento</td>
+                            <td>Minix, QNX</td>
+                        </tr>
+                        <tr>
+                            <td>Híbrido</td>
+                            <td>Equilibrio entre velocidad y estabilidad</td>
+                            <td>Windows, macOS</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <h3>Sistemas Operativos</h3>
+            <p>Una guía completa sobre el funcionamiento interno de los sistemas operativos</p>
+            <div class="footer-links">
+                <a href="#firmware">Firmware</a>
+                <a href="#bios">BIOS/UEFI</a>
+                <a href="#filesystems">Sistemas de Archivos</a>
+                <a href="#tipos-so">Tipos de SO</a>
+                <a href="#interfaz">Interfaz</a>
+                <a href="#services">Servicios</a>
+                <a href="#processes">Procesos</a>
+                <a href="#ipc">IPC</a>
+                <a href="#memory">Memoria</a>
+                <a href="#kernel">Kernel</a>
+            </div>
+            <p class="copyright">© 2025 - Bianca Belabarba</p>
+        </div>
+    </footer>
+
+    <script src="/script/app.js"></script>
+</body>
+</html>
